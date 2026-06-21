@@ -1,0 +1,3771 @@
+[
+  {
+    "id": "001_basic_01_instruction1",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs12.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs11.wav"
+    ],
+    "target_text": "导航开始，全程二十五公里，预计需要十二分钟。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "语速": "慢速"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs12.wav",
+    "official_info": {
+      "frames": 209086,
+      "samplerate": 44100,
+      "duration": 4.7411791383219954,
+      "channels": 1,
+      "bytes": 423262
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs11.wav"
+    ],
+    "local_path": "local/001_basic_01_instruction1.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "002_basic_01_instruction2",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs13.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs11.wav"
+    ],
+    "target_text": "导航开始，全程二十五公里，预计需要十二分钟。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "语速": "快速"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs13.wav",
+    "official_info": {
+      "frames": 157815,
+      "samplerate": 44100,
+      "duration": 3.5785714285714287,
+      "channels": 1,
+      "bytes": 320720
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs11.wav"
+    ],
+    "local_path": "local/002_basic_01_instruction2.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "003_basic_02_instruction1",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs22.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs21.wav"
+    ],
+    "target_text": "烟雨弥漫下，山环绕着水耸立着，水环绕着山流淌着。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "语速": "慢一点"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs22.wav",
+    "official_info": {
+      "frames": 338688,
+      "samplerate": 44100,
+      "duration": 7.68,
+      "channels": 1,
+      "bytes": 677420
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs21.wav"
+    ],
+    "local_path": "local/003_basic_02_instruction1.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "004_basic_02_instruction2",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs23.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs21.wav"
+    ],
+    "target_text": "烟雨弥漫下，山环绕着水耸立着，水环绕着山流淌着。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "语速": "快一点"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs23.wav",
+    "official_info": {
+      "frames": 211680,
+      "samplerate": 44100,
+      "duration": 4.8,
+      "channels": 1,
+      "bytes": 423404
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs21.wav"
+    ],
+    "local_path": "local/004_basic_02_instruction2.wav",
+    "local_info": {
+      "frames": 70560,
+      "samplerate": 44100,
+      "duration": 1.6,
+      "channels": 1,
+      "bytes": 141164
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "005_basic_03_instruction1",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs32.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs31.wav"
+    ],
+    "target_text": "目前共享出行市场处于高速增长阶段。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "音量": "低"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs32.wav",
+    "official_info": {
+      "frames": 239904,
+      "samplerate": 44100,
+      "duration": 5.44,
+      "channels": 1,
+      "bytes": 479852
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs31.wav"
+    ],
+    "local_path": "local/005_basic_03_instruction1.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "006_basic_03_instruction2",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs33.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs31.wav"
+    ],
+    "target_text": "目前共享出行市场处于高速增长阶段。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "音量": "高"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs33.wav",
+    "official_info": {
+      "frames": 225792,
+      "samplerate": 44100,
+      "duration": 5.12,
+      "channels": 1,
+      "bytes": 451628
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs31.wav"
+    ],
+    "local_path": "local/006_basic_03_instruction2.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "007_basic_04_instruction1",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs42.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs41.wav"
+    ],
+    "target_text": "北京在出行规模，城市影响力方面表现优异。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "音量": "尽量低一点"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs42.wav",
+    "official_info": {
+      "frames": 204443,
+      "samplerate": 44100,
+      "duration": 4.635895691609977,
+      "channels": 1,
+      "bytes": 413976
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs41.wav"
+    ],
+    "local_path": "local/007_basic_04_instruction1.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "008_basic_04_instruction2",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs43.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs41.wav"
+    ],
+    "target_text": "北京在出行规模，城市影响力方面表现优异。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "音量": "尽量高一点"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs43.wav",
+    "official_info": {
+      "frames": 225792,
+      "samplerate": 44100,
+      "duration": 5.12,
+      "channels": 1,
+      "bytes": 451628
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs41.wav"
+    ],
+    "local_path": "local/008_basic_04_instruction2.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "009_basic_05_instruction1",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs52.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs51.wav"
+    ],
+    "target_text": "他们脱掉笨重的冬衣，走起路来腰杆挺直步履轻盈。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "基频": "低"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs52.wav",
+    "official_info": {
+      "frames": 282240,
+      "samplerate": 44100,
+      "duration": 6.4,
+      "channels": 1,
+      "bytes": 564524
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs51.wav"
+    ],
+    "local_path": "local/009_basic_05_instruction1.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "010_basic_05_instruction2",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs53.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs51.wav"
+    ],
+    "target_text": "他们脱掉笨重的冬衣，走起路来腰杆挺直步履轻盈。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "基频": "高"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs53.wav",
+    "official_info": {
+      "frames": 282240,
+      "samplerate": 44100,
+      "duration": 6.4,
+      "channels": 1,
+      "bytes": 564524
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs51.wav"
+    ],
+    "local_path": "local/010_basic_05_instruction2.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "011_basic_06_instruction1",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs62.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs61.wav"
+    ],
+    "target_text": "自动驾驶将大幅提升出行安全，效率。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "基频": "低一点"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs62.wav",
+    "official_info": {
+      "frames": 197568,
+      "samplerate": 44100,
+      "duration": 4.48,
+      "channels": 1,
+      "bytes": 395180
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs61.wav"
+    ],
+    "local_path": "local/011_basic_06_instruction1.wav",
+    "local_info": {
+      "frames": 70560,
+      "samplerate": 44100,
+      "duration": 1.6,
+      "channels": 1,
+      "bytes": 141164
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "012_basic_06_instruction2",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs63.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs61.wav"
+    ],
+    "target_text": "自动驾驶将大幅提升出行安全，效率。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "基频": "高一点"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs63.wav",
+    "official_info": {
+      "frames": 211680,
+      "samplerate": 44100,
+      "duration": 4.8,
+      "channels": 1,
+      "bytes": 423404
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs61.wav"
+    ],
+    "local_path": "local/012_basic_06_instruction2.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "013_dialect_01",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_1.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect11.wav"
+    ],
+    "target_text": "佢系头大冇脑脑大生草种",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "广粤话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_1.wav",
+    "official_info": {
+      "frames": 169344,
+      "samplerate": 44100,
+      "duration": 3.84,
+      "channels": 1,
+      "bytes": 338732
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect11.wav"
+    ],
+    "local_path": "local/013_dialect_01.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "014_dialect_02",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_2.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect22.wav"
+    ],
+    "target_text": "今个周末全场货品低至五折，数量有限，卖晒就冇?喇。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "广粤话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_2.wav",
+    "official_info": {
+      "frames": 268128,
+      "samplerate": 44100,
+      "duration": 6.08,
+      "channels": 1,
+      "bytes": 536300
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect22.wav"
+    ],
+    "local_path": "local/014_dialect_02.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "015_dialect_03",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_3.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect33.wav"
+    ],
+    "target_text": "我觉得社会企业同个人都有责任",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "广粤话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_3.wav",
+    "official_info": {
+      "frames": 158760,
+      "samplerate": 44100,
+      "duration": 3.6,
+      "channels": 1,
+      "bytes": 317564
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect33.wav"
+    ],
+    "local_path": "local/015_dialect_03.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "016_dialect_04",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_4.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect44.wav"
+    ],
+    "target_text": "你嚟探我，我真系好感动，好耐冇见你啦！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "广粤话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_4.wav",
+    "official_info": {
+      "frames": 144648,
+      "samplerate": 44100,
+      "duration": 3.28,
+      "channels": 1,
+      "bytes": 289340
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect44.wav"
+    ],
+    "local_path": "local/016_dialect_04.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "017_dialect_05",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_5.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect55.wav"
+    ],
+    "target_text": "快啲啦，唔好再拖拖拉拉，大家都等紧你开会呀",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "广粤话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_5.wav",
+    "official_info": {
+      "frames": 352800,
+      "samplerate": 44100,
+      "duration": 8.0,
+      "channels": 1,
+      "bytes": 705644
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect55.wav"
+    ],
+    "local_path": "local/017_dialect_05.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "018_dialect_06",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_6.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect66.wav"
+    ],
+    "target_text": "你要自己打扮，不穿咋个晓得穿起漂不漂亮嘛？看我们这新款多时尚。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "川渝话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_6.wav",
+    "official_info": {
+      "frames": 232848,
+      "samplerate": 44100,
+      "duration": 5.28,
+      "channels": 1,
+      "bytes": 465740
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect66.wav"
+    ],
+    "local_path": "local/018_dialect_06.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "019_dialect_07",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_7.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect77.wav"
+    ],
+    "target_text": "赛尔号那个时候，才出来的时候，还是他那个机制，还是特别好耍的。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "川渝话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_7.wav",
+    "official_info": {
+      "frames": 285768,
+      "samplerate": 44100,
+      "duration": 6.48,
+      "channels": 1,
+      "bytes": 571580
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect77.wav"
+    ],
+    "local_path": "local/019_dialect_07.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "020_dialect_08",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_8.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect88.wav"
+    ],
+    "target_text": "哎，刚刚晚上想吃点啥子？煮点火锅要得。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "川渝话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_8.wav",
+    "official_info": {
+      "frames": 254016,
+      "samplerate": 44100,
+      "duration": 5.76,
+      "channels": 1,
+      "bytes": 508076
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect88.wav"
+    ],
+    "local_path": "local/020_dialect_08.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "021_dialect_09",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_9.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect99.wav"
+    ],
+    "target_text": "你晓不晓得？你啥我都喜欢，嗯，就是有一点不喜欢装。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "川渝话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_9.wav",
+    "official_info": {
+      "frames": 310464,
+      "samplerate": 44100,
+      "duration": 7.04,
+      "channels": 1,
+      "bytes": 620972
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect99.wav"
+    ],
+    "local_path": "local/021_dialect_09.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "022_dialect_10",
+    "section": "Same Dialect/Cross-Dialect Control: Generating Cantonese and Sichuanese from Mandarin and Native Prompts",
+    "section_key": "dialect",
+    "official_src": "static/audio/dialect/dialect_10.wav",
+    "ref_srcs": [
+      "static/audio/dialect/dialect1010.wav"
+    ],
+    "target_text": "你那哈屋头还有电脑，那时候就已经先进了。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "方言": "川渝话"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__dialect__dialect_10.wav",
+    "official_info": {
+      "frames": 254016,
+      "samplerate": 44100,
+      "duration": 5.76,
+      "channels": 1,
+      "bytes": 508076
+    },
+    "ref_paths": [
+      "refs/static__audio__dialect__dialect1010.wav"
+    ],
+    "local_path": "local/022_dialect_10.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "023_emotion_01",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo12.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo11.wav"
+    ],
+    "target_text": "If these examinations are held orally, they may be known colloquially as \"orals\".",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "高兴"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo12.wav",
+    "official_info": {
+      "frames": 268128,
+      "samplerate": 44100,
+      "duration": 6.08,
+      "channels": 1,
+      "bytes": 536300
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo11.wav"
+    ],
+    "local_path": "local/023_emotion_01.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "024_emotion_02",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo22.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo21.wav"
+    ],
+    "target_text": "I’m done arguing with you. You're not worth my time!",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "愤怒"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo22.wav",
+    "official_info": {
+      "frames": 211680,
+      "samplerate": 44100,
+      "duration": 4.8,
+      "channels": 1,
+      "bytes": 423404
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo21.wav"
+    ],
+    "local_path": "local/024_emotion_02.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "025_emotion_03",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo32.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo31.wav"
+    ],
+    "target_text": "In cities, driving speeds are set by which lane a driver is in.",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "愤怒"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo32.wav",
+    "official_info": {
+      "frames": 239904,
+      "samplerate": 44100,
+      "duration": 5.44,
+      "channels": 1,
+      "bytes": 479852
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo31.wav"
+    ],
+    "local_path": "local/025_emotion_03.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "026_emotion_04",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo42.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo41.wav"
+    ],
+    "target_text": "Everything has changed. The promises and dreams we once had are shattered. How should I face this?",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "悲伤"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo42.wav",
+    "official_info": {
+      "frames": 366912,
+      "samplerate": 44100,
+      "duration": 8.32,
+      "channels": 1,
+      "bytes": 733868
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo41.wav"
+    ],
+    "local_path": "local/026_emotion_04.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "027_emotion_05",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo52.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo51.wav"
+    ],
+    "target_text": "But it does not allow for adding new members to interfaces.",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "高兴"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo52.wav",
+    "official_info": {
+      "frames": 183456,
+      "samplerate": 44100,
+      "duration": 4.16,
+      "channels": 1,
+      "bytes": 366956
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo51.wav"
+    ],
+    "local_path": "local/027_emotion_05.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "028_emotion_06",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo62.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo61.wav"
+    ],
+    "target_text": "港湾道是每年农历新年举行的香港新春花车巡游的路线之一。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "愤怒"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo62.wav",
+    "official_info": {
+      "frames": 144960,
+      "samplerate": 24000,
+      "duration": 6.04,
+      "channels": 1,
+      "bytes": 579920
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo61.wav"
+    ],
+    "local_path": "local/028_emotion_06.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "029_emotion_07",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo82.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo81.wav"
+    ],
+    "target_text": "我觉得自己好像在黑暗中迷失了，再也找不到出口了。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "悲伤"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo82.wav",
+    "official_info": {
+      "frames": 324576,
+      "samplerate": 44100,
+      "duration": 7.36,
+      "channels": 1,
+      "bytes": 649196
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo81.wav"
+    ],
+    "local_path": "local/029_emotion_07.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "030_emotion_08",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo92.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo91.wav"
+    ],
+    "target_text": "我竟然抢到了陈奕迅的演唱会门票！太棒了！终于可以现场听一听他的歌声了！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "高兴"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo92.wav",
+    "official_info": {
+      "frames": 366912,
+      "samplerate": 44100,
+      "duration": 8.32,
+      "channels": 1,
+      "bytes": 733868
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo91.wav"
+    ],
+    "local_path": "local/030_emotion_08.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "031_emotion_09",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo102.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo101.wav"
+    ],
+    "target_text": "我们俩从一开始就君子之交，都说好啦，背信弃义出尔反尔的是她，我告诉你这件事我是受害者。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "悲伤"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo102.wav",
+    "official_info": {
+      "frames": 564480,
+      "samplerate": 44100,
+      "duration": 12.8,
+      "channels": 1,
+      "bytes": 1129004
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo101.wav"
+    ],
+    "local_path": "local/031_emotion_09.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "032_emotion_10",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo112.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo111.wav"
+    ],
+    "target_text": "有些软体开发者也注意到软体度量已成为软体开发过程中的一部份。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "表达时要悲伤一点。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo112.wav",
+    "official_info": {
+      "frames": 395136,
+      "samplerate": 44100,
+      "duration": 8.96,
+      "channels": 1,
+      "bytes": 790316
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo111.wav"
+    ],
+    "local_path": "local/032_emotion_10.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "033_emotion_11",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo122.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo121.wav"
+    ],
+    "target_text": "I bought my first mountain bike with my own earnings, a Merida Warrior 500! Go me!",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "把这件事说得高兴一点。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo122.wav",
+    "official_info": {
+      "frames": 296352,
+      "samplerate": 44100,
+      "duration": 6.72,
+      "channels": 1,
+      "bytes": 592748
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo121.wav"
+    ],
+    "local_path": "local/033_emotion_11.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "034_emotion_12",
+    "section": "Same Emotion/Cross-Emotion Control: Cross-Emotion Synthesis Using a Single Neutral Prompt",
+    "section_key": "emotion",
+    "official_src": "static/audio/emotion/emo132.wav",
+    "ref_srcs": [
+      "static/audio/emotion/emo131.wav"
+    ],
+    "target_text": "I ran into a teacher I hadn’t seen in years at the coffee shop today. He still remembered me, and we talked about so many fun memories.",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "情感": "表达时，请务必流露出高兴的情感。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__emotion__emo132.wav",
+    "official_info": {
+      "frames": 409248,
+      "samplerate": 44100,
+      "duration": 9.28,
+      "channels": 1,
+      "bytes": 818540
+    },
+    "ref_paths": [
+      "refs/static__audio__emotion__emo131.wav"
+    ],
+    "local_path": "local/034_emotion_12.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "035_ip_01",
+    "section": "Built-in premium sounds: Over 100 Built-in, High-Quality Timbres",
+    "section_key": "ip",
+    "official_src": "static/audio/ip/ip9.wav",
+    "ref_srcs": [],
+    "target_text": "这款产品的名字，叫变态坑爹牛肉丸。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "IP": "灵小甄"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__ip__ip9.wav",
+    "official_info": {
+      "frames": 155232,
+      "samplerate": 44100,
+      "duration": 3.52,
+      "channels": 1,
+      "bytes": 310508
+    },
+    "ref_paths": [],
+    "local_path": "local/035_ip_01.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "036_ip_02",
+    "section": "Built-in premium sounds: Over 100 Built-in, High-Quality Timbres",
+    "section_key": "ip",
+    "official_src": "static/audio/ip/ip10.wav",
+    "ref_srcs": [],
+    "target_text": "认为在中文歌曲里，夹杂几句英文就很时髦。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "IP": "灵梦"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__ip__ip10.wav",
+    "official_info": {
+      "frames": 211680,
+      "samplerate": 44100,
+      "duration": 4.8,
+      "channels": 1,
+      "bytes": 423404
+    },
+    "ref_paths": [],
+    "local_path": "local/036_ip_02.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "037_ip_03",
+    "section": "Built-in premium sounds: Over 100 Built-in, High-Quality Timbres",
+    "section_key": "ip",
+    "official_src": "static/audio/ip/ip11.wav",
+    "ref_srcs": [],
+    "target_text": "届时会按照原定计划，与国防部签署相关以地换地协议。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "IP": "灵岩"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__ip__ip11.wav",
+    "official_info": {
+      "frames": 211680,
+      "samplerate": 44100,
+      "duration": 4.8,
+      "channels": 1,
+      "bytes": 423404
+    },
+    "ref_paths": [],
+    "local_path": "local/037_ip_03.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "038_ip_04",
+    "section": "Built-in premium sounds: Over 100 Built-in, High-Quality Timbres",
+    "section_key": "ip",
+    "official_src": "static/audio/ip/ip12.wav",
+    "ref_srcs": [],
+    "target_text": "总裁问，刚才皮皮鲁唱的歌是谁的词谁的曲，大手笔呀。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "IP": "灵娇"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__ip__ip12.wav",
+    "official_info": {
+      "frames": 282240,
+      "samplerate": 44100,
+      "duration": 6.4,
+      "channels": 1,
+      "bytes": 564524
+    },
+    "ref_paths": [],
+    "local_path": "local/038_ip_04.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "039_ip_05",
+    "section": "Built-in premium sounds: Over 100 Built-in, High-Quality Timbres",
+    "section_key": "ip",
+    "official_src": "static/audio/ip/ip13.wav",
+    "ref_srcs": [],
+    "target_text": "新娘是一位俄国公主，坐着六只驯鹿拉的雪车，从芬兰一路而来。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "IP": "妩媚妲己"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__ip__ip13.wav",
+    "official_info": {
+      "frames": 366912,
+      "samplerate": 44100,
+      "duration": 8.32,
+      "channels": 1,
+      "bytes": 733868
+    },
+    "ref_paths": [],
+    "local_path": "local/039_ip_05.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "040_ip_06",
+    "section": "Built-in premium sounds: Over 100 Built-in, High-Quality Timbres",
+    "section_key": "ip",
+    "official_src": "static/audio/ip/ip14.wav",
+    "ref_srcs": [],
+    "target_text": "这就是它第二个特色——灵活的音色设计能力，你可以直接用文字描述，比如“知性女主播的声音”，它就能给你生成。要是懒得想，它还内置了一百多种精品音色，什么动漫角色、短视频配音统统搞定！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "IP": "灵绮木"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__ip__ip14.wav",
+    "official_info": {
+      "frames": 790272,
+      "samplerate": 44100,
+      "duration": 17.92,
+      "channels": 1,
+      "bytes": 3161168
+    },
+    "ref_paths": [],
+    "local_path": "local/040_ip_06.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "041_ip_07",
+    "section": "Built-in premium sounds: Over 100 Built-in, High-Quality Timbres",
+    "section_key": "ip",
+    "official_src": "static/audio/ip/ip15.wav",
+    "ref_srcs": [],
+    "target_text": "这就是它第二个特色——灵活的音色设计能力，你可以直接用文字描述，比如“知性女主播的声音”，它就能给你生成。要是懒得想，它还内置了一百多种精品音色，什么动漫角色、短视频配音统统搞定！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "IP": "灵若虚"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__ip__ip15.wav",
+    "official_info": {
+      "frames": 1001952,
+      "samplerate": 44100,
+      "duration": 22.72,
+      "channels": 1,
+      "bytes": 4007888
+    },
+    "ref_paths": [],
+    "local_path": "local/041_ip_07.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "042_ip_08",
+    "section": "Built-in premium sounds: Over 100 Built-in, High-Quality Timbres",
+    "section_key": "ip",
+    "official_src": "static/audio/ip/ip16.wav",
+    "ref_srcs": [],
+    "target_text": "这就是它第二个特色——灵活的音色设计能力，你可以直接用文字描述，比如“知性女主播的声音”，它就能给你生成。要是懒得想，它还内置了一百多种精品音色，什么动漫角色、短视频配音统统搞定！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "IP": "花小呗"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__ip__ip16.wav",
+    "official_info": {
+      "frames": 860832,
+      "samplerate": 44100,
+      "duration": 19.52,
+      "channels": 1,
+      "bytes": 3443408
+    },
+    "ref_paths": [],
+    "local_path": "local/042_ip_08.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "043_ip_09",
+    "section": "Built-in premium sounds: Over 100 Built-in, High-Quality Timbres",
+    "section_key": "ip",
+    "official_src": "static/audio/ip/ip17.wav",
+    "ref_srcs": [],
+    "target_text": "今天天气不错，要出去玩了。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "IP": "灵浅忧"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__ip__ip17.wav",
+    "official_info": {
+      "frames": 155232,
+      "samplerate": 44100,
+      "duration": 3.52,
+      "channels": 1,
+      "bytes": 621008
+    },
+    "ref_paths": [],
+    "local_path": "local/043_ip_09.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "044_style_01",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st1.wav",
+    "ref_srcs": [],
+    "target_text": "人家从那走过，他们就说我故意偷听，还说我是小广播，我偏要广播，偏要广播偏。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "性别: 女童声音. 音高: 音高尖锐，持续偏高. 语速: 语速迅捷，语气急促. 音量: 音量响亮，情绪饱满. 年龄: 学龄儿童. 清晰度: 吐字清晰，发音用力. 流畅度: 表达流畅，伴强调性重复. 口音: 标准普通话. 音色质感: 童声清亮，略显尖锐. 情绪: 激动委屈，带有抗议. 语调: 声调高昂，语势急切. 性格: 急躁率真，不甘示弱."
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st1.wav",
+    "official_info": {
+      "frames": 268128,
+      "samplerate": 44100,
+      "duration": 6.08,
+      "channels": 1,
+      "bytes": 536300
+    },
+    "ref_paths": [],
+    "local_path": "local/044_style_01.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "045_style_02",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st2.wav",
+    "ref_srcs": [],
+    "target_text": "这就是天望娃娃送给我的我一直舍不得丢掉它，你替我上交了吧。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "性别: 男性. 音高: 男性沉稳中低音. 语速: 语速舒缓，有自然停顿. 音量: 正常谈话音量. 年龄: 中老年男性. 清晰度: 吐字清晰，发音标准. 流畅度: 言语连贯，表达自然. 口音: 标准普通话. 音色质感: 音质温和，略显沧桑. 情绪: 饱含不舍与怀念，转为平静嘱托. 语调: 前段感叹意味，后段请求意味. 性格: 念旧重情，温和坦诚."
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st2.wav",
+    "official_info": {
+      "frames": 310464,
+      "samplerate": 44100,
+      "duration": 7.04,
+      "channels": 1,
+      "bytes": 620972
+    },
+    "ref_paths": [],
+    "local_path": "local/045_style_02.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "046_style_03",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st3.wav",
+    "ref_srcs": [],
+    "target_text": "没有欺负这孩子呢，报告团长没人欺负他，不是怎么的，他本来是给他师父小杨上门的，回来，就说鬼鬼的鬼。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "性别: 男性语音特征. 音高: 男性中低音域，初始疑问时音调上扬. 语速: 整体偏快，表述急切清晰. 音量: 正常交谈音量，偶有强调加重. 年龄: 青年至中年男性. 清晰度: 吐字清晰，发音标准. 流畅度: 叙述流畅，偶有为强调而设的短暂停顿. 口音: 带有北方地区特征的普通话. 音色质感: 声音较为浑厚，略带一丝沙哑质感. 情绪: 从关切疑问过渡到解释性陈述，略显急切. 语调: 初始疑问扬起，后转为肯定叙述语调. 性格: 显得坦率直接，急于说明情况."
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st3.wav",
+    "official_info": {
+      "frames": 409248,
+      "samplerate": 44100,
+      "duration": 9.28,
+      "channels": 1,
+      "bytes": 818540
+    },
+    "ref_paths": [],
+    "local_path": "local/046_style_03.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "047_style_04",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st4.wav",
+    "ref_srcs": [],
+    "target_text": "我们家好容易恢复成这个样子，你明知有危险，为什么还一定要拉着杉杉？",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "性别: 女性. 音高: 女性高音，句末随情绪上扬. 语速: 语速偏缓，充满恳切感. 音量: 音量正常，激动处略有提高. 年龄: 中年女性. 清晰度: 吐字清晰，略带哭腔. 流畅度: 整体流畅，因情绪略显迟缓. 口音: 标准普通话. 音色质感: 音色略显沙哑，蕴含悲伤. 情绪: 悲伤焦虑，带有不解与恳求. 语调: 起伏较大，表达焦急质问. 性格: 情感浓烈，忧心忡忡."
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st4.wav",
+    "official_info": {
+      "frames": 282240,
+      "samplerate": 44100,
+      "duration": 6.4,
+      "channels": 1,
+      "bytes": 564524
+    },
+    "ref_paths": [],
+    "local_path": "local/047_style_04.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "048_style_05",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st5.wav",
+    "ref_srcs": [],
+    "target_text": "我有个大哥叫小王，能吃饭也能喝汤，别看他手里没武器啊，说话赛过歪白的机关枪。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "用活泼的童声带着喜悦和兴奋不间断地讲述一个有趣的故事。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st5.wav",
+    "official_info": {
+      "frames": 324576,
+      "samplerate": 44100,
+      "duration": 7.36,
+      "channels": 1,
+      "bytes": 649196
+    },
+    "ref_paths": [],
+    "local_path": "local/048_style_05.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "049_style_06",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st6.wav",
+    "ref_srcs": [],
+    "target_text": "做人呢，最紧要就係开心。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "这是一个粤语地区长辈的声音，是一种带有地域特色的创意风格。他使用粤语（广东话），年长男性声音沉厚，语速较慢。语气在说教时显得严肃，但言语间仍透露出对家人的关心。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st6.wav",
+    "official_info": {
+      "frames": 211680,
+      "samplerate": 44100,
+      "duration": 4.8,
+      "channels": 1,
+      "bytes": 423404
+    },
+    "ref_paths": [],
+    "local_path": "local/049_style_06.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "050_style_07",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st7.wav",
+    "ref_srcs": [],
+    "target_text": "你睇你，成日挂住玩，书又唔读。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "这是一个粤语地区长辈的声音，是一种带有地域特色的创意风格。他使用粤语（广东话），年长男性声音沉厚，语速较慢。语气在说教时显得严肃，但言语间仍透露出对家人的关心。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st7.wav",
+    "official_info": {
+      "frames": 268128,
+      "samplerate": 44100,
+      "duration": 6.08,
+      "channels": 1,
+      "bytes": 536300
+    },
+    "ref_paths": [],
+    "local_path": "local/050_style_07.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "051_style_08",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st8.wav",
+    "ref_srcs": [],
+    "target_text": "哎呀我的妈呀，这嘎冷的天儿，你穿这点儿？",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "是一个粗犷豪放的东北大哥的声音，是一种极具地域辨识度的创意与特殊风格。他使用带有浓郁东北口音的普通话，中年男性声音洪亮，嗓门大。说话直来直去，语速快，语气中充满了幽默感和不拘小节的豪爽。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st8.wav",
+    "official_info": {
+      "frames": 197568,
+      "samplerate": 44100,
+      "duration": 4.48,
+      "channels": 1,
+      "bytes": 395180
+    },
+    "ref_paths": [],
+    "local_path": "local/051_style_08.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "052_style_09",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st9.wav",
+    "ref_srcs": [],
+    "target_text": "放松……现在……闭上你的眼睛……",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "这是一种ASMR耳语，属于一种旨在引发特殊感官体验的创意风格。这个女性使用轻柔的普通话进行耳语，声音气音成分重。音量极低，紧贴麦克风，语速极慢，旨在制造触发听者颅内快感的声学刺激。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st9.wav",
+    "official_info": {
+      "frames": 211680,
+      "samplerate": 44100,
+      "duration": 4.8,
+      "channels": 1,
+      "bytes": 423404
+    },
+    "ref_paths": [],
+    "local_path": "local/052_style_09.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "053_style_10",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st10.wav",
+    "ref_srcs": [],
+    "target_text": "听……这个声音……是不是……很舒服……",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "这是一种ASMR耳语，属>于一种旨在引发特殊感官体验的创意风格。这个女性使用轻柔的普通话进行耳语，声音气音成分重。音量极低，紧贴麦克风，语速极慢，旨在制造触发听者颅内快感的声学刺激。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st10.wav",
+    "official_info": {
+      "frames": 239904,
+      "samplerate": 44100,
+      "duration": 5.44,
+      "channels": 1,
+      "bytes": 479852
+    },
+    "ref_paths": [],
+    "local_path": "local/053_style_10.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "054_style_11",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st11.wav",
+    "ref_srcs": [],
+    "target_text": "球进了！进了进了进了！伟大的胜利！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "这是一个体育赛事激情解说员的声音，是极具感染力的创意与特殊风格。他使用高亢的普通话，中年男性声音沙哑（因长时间呐喊）。语速快如机枪，在关键时刻会瞬间爆发，语调充满了紧张、激动和不可思议的情绪。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st11.wav",
+    "official_info": {
+      "frames": 169344,
+      "samplerate": 44100,
+      "duration": 3.84,
+      "channels": 1,
+      "bytes": 338732
+    },
+    "ref_paths": [],
+    "local_path": "local/054_style_11.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "055_style_12",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st12.wav",
+    "ref_srcs": [],
+    "target_text": "妹这话，是说给本宫听的吗？",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "这是一个宫斗剧中的威严皇后的声音，展现了充满张力的戏剧叙事风格。她使用雍容华贵的普通话，中年女性声音沉稳。语速雍容和缓，但每个字都掷地有声，语气表面波澜不惊，实则暗藏锋芒和久居上位的威压。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st12.wav",
+    "official_info": {
+      "frames": 141120,
+      "samplerate": 44100,
+      "duration": 3.2,
+      "channels": 1,
+      "bytes": 282284
+    },
+    "ref_paths": [],
+    "local_path": "local/055_style_12.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "056_style_13",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st13.wav",
+    "ref_srcs": [],
+    "target_text": "放肆！在本宫面前，岂容你如此喧哗？",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "这是一个宫斗剧中的威严皇后的声音，展现了充满张力的戏剧叙事风格。她使用雍容华贵的普通话，中年女性声音沉稳。语速雍容和缓，但每个字都掷地有声，语气表面波澜不惊，实则暗藏锋芒和久居上位的威压。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st13.wav",
+    "official_info": {
+      "frames": 183456,
+      "samplerate": 44100,
+      "duration": 4.16,
+      "channels": 1,
+      "bytes": 366956
+    },
+    "ref_paths": [],
+    "local_path": "local/056_style_13.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "057_style_14",
+    "section": "Zero-Shot Synthesis of Custom Vocal Identities via Natural Language Descriptions",
+    "section_key": "style",
+    "official_src": "static/audio/style/st14.wav",
+    "ref_srcs": [],
+    "target_text": "呵呵，看来，你还是不太明白自己的处境啊。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "风格": "这是一个古装剧中的腹黑反派的声音，充满了戏剧性的叙事张力。他使用华丽而阴柔的普通话，青年男性声音说话时语速慢条斯理，语气看似温和，却在句尾带着一丝不易察觉的冷笑和威胁，让人不寒而栗。"
+    },
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": true,
+    "official_path": "official/static__audio__style__st14.wav",
+    "official_info": {
+      "frames": 197568,
+      "samplerate": 44100,
+      "duration": 4.48,
+      "channels": 1,
+      "bytes": 395180
+    },
+    "ref_paths": [],
+    "local_path": "local/057_style_14.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "058_podcast_01",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod13.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod11.wav",
+      "static/audio/podcast/pod12.wav"
+    ],
+    "target_text": "speaker_1: 你可以说一下，就大概说一下，可能虽然我也不知道，我看过那部电影没有。 speaker_2: 就是那个叫什么，变相一节课的嘛。 speaker_1: 嗯。 speaker_2: 一部搞笑的电影。 speaker_1: 一部搞笑的。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod13.wav",
+    "official_info": {
+      "frames": 536256,
+      "samplerate": 44100,
+      "duration": 12.16,
+      "channels": 1,
+      "bytes": 1072556
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod11.wav",
+      "refs/static__audio__podcast__pod12.wav"
+    ],
+    "local_path": "local/058_podcast_01.wav",
+    "local_info": {
+      "frames": 70560,
+      "samplerate": 44100,
+      "duration": 1.6,
+      "channels": 1,
+      "bytes": 141164
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "059_podcast_02",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod23.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod21.wav",
+      "static/audio/podcast/pod22.wav"
+    ],
+    "target_text": "speaker_1: 所以你想成功的话，就推荐你看这些书。 speaker_2: 我会有时间去看一看的。 speaker_1: 要是像我看的话，我就会感觉特别的。 speaker_2: 枯燥。 speaker_1: 对枯燥无聊毕竟是古文也看不懂除非那些。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod23.wav",
+    "official_info": {
+      "frames": 606816,
+      "samplerate": 44100,
+      "duration": 13.76,
+      "channels": 1,
+      "bytes": 1213676
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod21.wav",
+      "refs/static__audio__podcast__pod22.wav"
+    ],
+    "local_path": "local/059_podcast_02.wav",
+    "local_info": {
+      "frames": 70560,
+      "samplerate": 44100,
+      "duration": 1.6,
+      "channels": 1,
+      "bytes": 141164
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "060_podcast_03",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod33.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod31.wav",
+      "static/audio/podcast/pod32.wav"
+    ],
+    "target_text": "speaker_1: 知道家长在考虑什么让家长也知道孩子们在考虑什么。 speaker_2: 对。 speaker_1: 减少矛盾。 speaker_2: 对，就是感觉其实出这些电影或者电视剧，也是挺好的让彼此更加了解一下，我感觉如果是一个家长和一个小孩儿，去看电视剧的话，收获也是蛮多的。 speaker_1: 那你还有什么比较好的电影介绍给我呢。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod33.wav",
+    "official_info": {
+      "frames": 1157184,
+      "samplerate": 44100,
+      "duration": 26.24,
+      "channels": 1,
+      "bytes": 2314412
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod31.wav",
+      "refs/static__audio__podcast__pod32.wav"
+    ],
+    "local_path": "local/060_podcast_03.wav",
+    "local_info": {
+      "frames": 70560,
+      "samplerate": 44100,
+      "duration": 1.6,
+      "channels": 1,
+      "bytes": 141164
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "061_podcast_04",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod43.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod41.wav",
+      "static/audio/podcast/pod42.wav"
+    ],
+    "target_text": "speaker_1: 上个厕所，然后那有专门的人给你，就是你上厕所之前，专门有个人给你递纸了。 speaker_2: 对，上个厕所会出来给你递毛巾。 speaker_1: 啊对，让你去擦手这些什么的。 speaker_2: 是的。 speaker_1: 服务，服务非常周到，不过也有少数人就说，这个服务实在太久了，就是，就，就是像那种，就是那个。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod43.wav",
+    "official_info": {
+      "frames": 790272,
+      "samplerate": 44100,
+      "duration": 17.92,
+      "channels": 1,
+      "bytes": 1580588
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod41.wav",
+      "refs/static__audio__podcast__pod42.wav"
+    ],
+    "local_path": "local/061_podcast_04.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "062_podcast_05",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod53.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod51.wav",
+      "static/audio/podcast/pod52.wav"
+    ],
+    "target_text": "speaker_1: 什么东西啊？ speaker_2: 叫那个的哪吒的那个。 speaker_1: 啊，那个哪吒，但是我没有去看一看嘛。 speaker_2: 我也没看过。 speaker_1: 我当时好像是本来是要去看的。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod53.wav",
+    "official_info": {
+      "frames": 423360,
+      "samplerate": 44100,
+      "duration": 9.6,
+      "channels": 1,
+      "bytes": 846764
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod51.wav",
+      "refs/static__audio__podcast__pod52.wav"
+    ],
+    "local_path": "local/062_podcast_05.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "063_podcast_06",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod63.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod61.wav",
+      "static/audio/podcast/pod62.wav"
+    ],
+    "target_text": "speaker_1: 啊，我吃过。 speaker_2: 是不是。 speaker_1: 因为我之前去过山东一次吃过人家那杂粮煎饼。 speaker_2: 反正跟咱们这儿，不一样是吧，正宗的人家那是正宗的。 speaker_1: 本地的。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod63.wav",
+    "official_info": {
+      "frames": 522144,
+      "samplerate": 44100,
+      "duration": 11.84,
+      "channels": 1,
+      "bytes": 1044332
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod61.wav",
+      "refs/static__audio__podcast__pod62.wav"
+    ],
+    "local_path": "local/063_podcast_06.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "064_podcast_07",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod73.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod71.wav",
+      "static/audio/podcast/pod72.wav"
+    ],
+    "target_text": "speaker_1: 那就之前的妆都毁掉了。 speaker_2: 嗯，是是是。 speaker_1: 然后之后就是睫毛。 speaker_2: 哦，对，那睫毛涂睫毛膏。 speaker_1: 画睫呃涂睫毛的时候，先夹一下睫毛，夹。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod73.wav",
+    "official_info": {
+      "frames": 451584,
+      "samplerate": 44100,
+      "duration": 10.24,
+      "channels": 1,
+      "bytes": 903212
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod71.wav",
+      "refs/static__audio__podcast__pod72.wav"
+    ],
+    "local_path": "local/064_podcast_07.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "065_podcast_08",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod83.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod81.wav",
+      "static/audio/podcast/pod82.wav"
+    ],
+    "target_text": "speaker_1: 嗯哪三个字。 speaker_2: 足力健。 speaker_1: 哦听说过。 speaker_2: 那你给我讲讲。 speaker_1: 我听说这个足力健对老年人的脚底有好处，而且边走路都能健身是吗。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod83.wav",
+    "official_info": {
+      "frames": 508032,
+      "samplerate": 44100,
+      "duration": 11.52,
+      "channels": 1,
+      "bytes": 1016108
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod81.wav",
+      "refs/static__audio__podcast__pod82.wav"
+    ],
+    "local_path": "local/065_podcast_08.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "066_podcast_09",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod93.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod91.wav",
+      "static/audio/podcast/pod92.wav"
+    ],
+    "target_text": "speaker_1: 就这样子，嗯，一般男生都是看什么电影啊？ 推理的吗？ 还是什么。 speaker_2: 也不是吧，就是看那种，嗯，具体也说不出哪种类型嘛。 speaker_1: 具体也说不出。 speaker_2: 嗯。 speaker_1: 就是都有看一点。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod93.wav",
+    "official_info": {
+      "frames": 564480,
+      "samplerate": 44100,
+      "duration": 12.8,
+      "channels": 1,
+      "bytes": 1129004
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod91.wav",
+      "refs/static__audio__podcast__pod92.wav"
+    ],
+    "local_path": "local/066_podcast_09.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "067_podcast_10",
+    "section": "Multi-person conversation",
+    "section_key": "podcast",
+    "official_src": "static/audio/podcast/pod103.wav",
+    "ref_srcs": [
+      "static/audio/podcast/pod101.wav",
+      "static/audio/podcast/pod102.wav"
+    ],
+    "target_text": "speaker_1: 是了，只有你，化化起妆了才能充实呢，自信心呃然后才，感觉自己的心情是美美哒的。 speaker_2: 你想化妆是，呃那就从眉毛开始说不是从打底开始说吧。 speaker_1: 嗯说，好想听呢。 speaker_2: 洁面以后就是拍水乳，水乳霜。 speaker_1: 嗯。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": null,
+    "prompt_text": "",
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__podcast__pod103.wav",
+    "official_info": {
+      "frames": 973728,
+      "samplerate": 44100,
+      "duration": 22.08,
+      "channels": 1,
+      "bytes": 1947500
+    },
+    "ref_paths": [
+      "refs/static__audio__podcast__pod101.wav",
+      "refs/static__audio__podcast__pod102.wav"
+    ],
+    "local_path": "local/067_podcast_10.wav",
+    "local_info": {
+      "frames": 70560,
+      "samplerate": 44100,
+      "duration": 1.6,
+      "channels": 1,
+      "bytes": 141164
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "068_music_01",
+    "section": "Music",
+    "section_key": "music",
+    "official_src": "static/audio/music/music1.wav",
+    "ref_srcs": [],
+    "target_text": " Genre: 迪斯科. Mood: 活力四射 / 精力充沛. Instrument: 电吉他. Theme: 运动. Duration: 30s",
+    "prompt": "Please generate music based on the following description.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__music__music1.wav",
+    "official_info": {
+      "frames": 1312416,
+      "samplerate": 44100,
+      "duration": 29.76,
+      "channels": 1,
+      "bytes": 2624876
+    },
+    "ref_paths": [],
+    "local_path": "local/068_music_01.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "069_music_02",
+    "section": "Music",
+    "section_key": "music",
+    "official_src": "static/audio/music/music2.wav",
+    "ref_srcs": [],
+    "target_text": " Genre: 当代古典音乐. Mood: 温暖 / 友善. Instrument: 合成拨弦. Theme: 节日. Duration: 60s.",
+    "prompt": "Please generate music based on the following description.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__music__music2.wav",
+    "official_info": {
+      "frames": 2638944,
+      "samplerate": 44100,
+      "duration": 59.84,
+      "channels": 1,
+      "bytes": 5277932
+    },
+    "ref_paths": [],
+    "local_path": "local/069_music_02.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "070_music_03",
+    "section": "Music",
+    "section_key": "music",
+    "official_src": "static/audio/music/music3.wav",
+    "ref_srcs": [],
+    "target_text": " Genre: 电子舞曲. Mood: 自信 / 坚定. Instrument: 架子鼓. Theme: 节日. Duration: 47s.",
+    "prompt": "Please generate music based on the following description.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__music__music3.wav",
+    "official_info": {
+      "frames": 2060352,
+      "samplerate": 44100,
+      "duration": 46.72,
+      "channels": 1,
+      "bytes": 4120748
+    },
+    "ref_paths": [],
+    "local_path": "local/070_music_03.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "071_music_04",
+    "section": "Music",
+    "section_key": "music",
+    "official_src": "static/audio/music/music4.wav",
+    "ref_srcs": [],
+    "target_text": " Genre: 独立民谣. Mood: 鼓舞人心 / 充满希望. Instrument: 合成铜管乐器. Theme: 节日. Duration: 63s.",
+    "prompt": "Please generate music based on the following description.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__music__music4.wav",
+    "official_info": {
+      "frames": 2765952,
+      "samplerate": 44100,
+      "duration": 62.72,
+      "channels": 1,
+      "bytes": 5531948
+    },
+    "ref_paths": [],
+    "local_path": "local/071_music_04.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "072_music_05",
+    "section": "Music",
+    "section_key": "music",
+    "official_src": "static/audio/music/music5.wav",
+    "ref_srcs": [],
+    "target_text": " Genre: 流行摇滚. Mood: 温暖 / 友善. Instrument: 低音鼓. Theme: 旅行. Duration: 76s.",
+    "prompt": "Please generate music based on the following description.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__music__music5.wav",
+    "official_info": {
+      "frames": 3344544,
+      "samplerate": 44100,
+      "duration": 75.84,
+      "channels": 1,
+      "bytes": 6689132
+    },
+    "ref_paths": [],
+    "local_path": "local/072_music_05.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "073_music_06",
+    "section": "Music",
+    "section_key": "music",
+    "official_src": "static/audio/music/music6.wav",
+    "ref_srcs": [],
+    "target_text": " Genre: 电子舞曲. Mood: 快乐. Instrument: 定音鼓. Theme: 好时光. Duration: 61s.",
+    "prompt": "Please generate music based on the following description.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__music__music6.wav",
+    "official_info": {
+      "frames": 2681280,
+      "samplerate": 44100,
+      "duration": 60.8,
+      "channels": 1,
+      "bytes": 5362604
+    },
+    "ref_paths": [],
+    "local_path": "local/073_music_06.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "074_music_07",
+    "section": "Music",
+    "section_key": "music",
+    "official_src": "static/audio/music/music7.wav",
+    "ref_srcs": [],
+    "target_text": " Genre: 流行乐. Mood: 温暖 / 友善. Instrument: 合成铜管乐器. Theme: 庆典与喜悦. Duration: 41s.",
+    "prompt": "Please generate music based on the following description.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__music__music7.wav",
+    "official_info": {
+      "frames": 1806336,
+      "samplerate": 44100,
+      "duration": 40.96,
+      "channels": 1,
+      "bytes": 3612716
+    },
+    "ref_paths": [],
+    "local_path": "local/074_music_07.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "075_music_08",
+    "section": "Music",
+    "section_key": "music",
+    "official_src": "static/audio/music/music8.wav",
+    "ref_srcs": [],
+    "target_text": " Genre: 当代古典音乐. Mood: 鼓舞人心 / 充满希望. Instrument: 合成拨弦. Theme: 庆典与喜悦. Duration: 45s.",
+    "prompt": "Please generate music based on the following description.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__music__music8.wav",
+    "official_info": {
+      "frames": 1975680,
+      "samplerate": 44100,
+      "duration": 44.8,
+      "channels": 1,
+      "bytes": 3951404
+    },
+    "ref_paths": [],
+    "local_path": "local/075_music_08.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "076_music_09",
+    "section": "Music",
+    "section_key": "music",
+    "official_src": "static/audio/music/music9.wav",
+    "ref_srcs": [],
+    "target_text": " Genre: 电子舞曲. Mood: 鼓舞人心 / 充满希望. Instrument: 电吉他. Theme: 运动. Duration: 94s.",
+    "prompt": "Please generate music based on the following description.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__music__music9.wav",
+    "official_info": {
+      "frames": 4134816,
+      "samplerate": 44100,
+      "duration": 93.76,
+      "channels": 1,
+      "bytes": 8269676
+    },
+    "ref_paths": [],
+    "local_path": "local/076_music_09.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "077_speech_music_01",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm12.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm11.wav"
+    ],
+    "target_text": "全神贯注，跟上这强劲的节奏，冲向终点吧！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "电子舞曲.",
+        "Mood": "活力四射.",
+        "Instrument": "合成铜管乐器.",
+        "Theme": "运动.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm12.wav",
+    "official_info": {
+      "frames": 239904,
+      "samplerate": 44100,
+      "duration": 5.44,
+      "channels": 1,
+      "bytes": 479852
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm11.wav"
+    ],
+    "local_path": "local/077_speech_music_01.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "078_speech_music_02",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm22.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm21.wav"
+    ],
+    "target_text": "阳光洒满公路，带上行囊，出发去远方！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "流行摇滚.",
+        "Mood": "快乐.",
+        "Instrument": "电吉他.",
+        "Theme": "旅行.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm22.wav",
+    "official_info": {
+      "frames": 225792,
+      "samplerate": 44100,
+      "duration": 5.12,
+      "channels": 1,
+      "bytes": 451628
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm21.wav"
+    ],
+    "local_path": "local/078_speech_music_02.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "079_speech_music_03",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm32.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm31.wav"
+    ],
+    "target_text": "派对时刻到！让我们在鼓点中祝你生日快乐！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "迪斯科.",
+        "Mood": "兴奋.",
+        "Instrument": "架子鼓.",
+        "Theme": "生日.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm32.wav",
+    "official_info": {
+      "frames": 183456,
+      "samplerate": 44100,
+      "duration": 4.16,
+      "channels": 1,
+      "bytes": 366956
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm31.wav"
+    ],
+    "local_path": "local/079_speech_music_03.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "080_speech_music_04",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm42.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm41.wav"
+    ],
+    "target_text": "汗水在燃烧，感受这股能量，你就是最强的！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "电子舞曲.",
+        "Mood": "兴奋.",
+        "Instrument": "合成铜管乐器.",
+        "Theme": "运动.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm42.wav",
+    "official_info": {
+      "frames": 183456,
+      "samplerate": 44100,
+      "duration": 4.16,
+      "channels": 1,
+      "bytes": 366956
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm41.wav"
+    ],
+    "local_path": "local/080_speech_music_04.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "081_speech_music_05",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm52.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm51.wav"
+    ],
+    "target_text": "踏上未知的旅程，每一步都充满未知的惊喜！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "流行摇滚.",
+        "Mood": "活力四射.",
+        "Instrument": "架子鼓.",
+        "Theme": "旅行.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm52.wav",
+    "official_info": {
+      "frames": 155232,
+      "samplerate": 44100,
+      "duration": 3.52,
+      "channels": 1,
+      "bytes": 310508
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm51.wav"
+    ],
+    "local_path": "local/081_speech_music_05.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "082_speech_music_06",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm62.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm61.wav"
+    ],
+    "target_text": "吹灭蜡烛前，先跟着旋律尽情摇摆吧！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "迪斯科.",
+        "Mood": "快乐.",
+        "Instrument": "电吉他.",
+        "Theme": "生日.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm62.wav",
+    "official_info": {
+      "frames": 169344,
+      "samplerate": 44100,
+      "duration": 3.84,
+      "channels": 1,
+      "bytes": 338732
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm61.wav"
+    ],
+    "local_path": "local/082_speech_music_06.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "083_speech_music_07",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm72.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm71.wav"
+    ],
+    "target_text": "这是属于你的闪耀时刻，生日派对正式开始！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "电子舞曲.",
+        "Mood": "快乐.",
+        "Instrument": "合成铜管乐器.",
+        "Theme": "生日.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm72.wav",
+    "official_info": {
+      "frames": 183456,
+      "samplerate": 44100,
+      "duration": 4.16,
+      "channels": 1,
+      "bytes": 366956
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm71.wav"
+    ],
+    "local_path": "local/083_speech_music_07.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "084_speech_music_08",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm82.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm81.wav"
+    ],
+    "target_text": "超越极限，感受心跳的轰鸣，永不言弃！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "流行摇滚.",
+        "Mood": "兴奋.",
+        "Instrument": "电吉他.",
+        "Theme": "运动.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm82.wav",
+    "official_info": {
+      "frames": 183456,
+      "samplerate": 44100,
+      "duration": 4.16,
+      "channels": 1,
+      "bytes": 366956
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm81.wav"
+    ],
+    "local_path": "local/084_speech_music_08.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "085_speech_music_09",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm92.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm91.wav"
+    ],
+    "target_text": "在霓虹闪烁的异国街头，找寻失落的快乐！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "迪斯科.",
+        "Mood": "活力四射.",
+        "Instrument": "架子鼓.",
+        "Theme": "旅行.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm92.wav",
+    "official_info": {
+      "frames": 183456,
+      "samplerate": 44100,
+      "duration": 4.16,
+      "channels": 1,
+      "bytes": 366956
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm91.wav"
+    ],
+    "local_path": "local/085_speech_music_09.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "086_speech_music_10",
+    "section": "Speech/Music Mono Generation: Single-Channel Generation of Speech and Music",
+    "section_key": "speech_music",
+    "official_src": "static/audio/speech_music/sm102.wav",
+    "ref_srcs": [
+      "static/audio/speech_music/sm101.wav"
+    ],
+    "target_text": "运动让生活更有趣，让我们一起快乐出发！",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "Genre": "流行摇滚.",
+        "Mood": "快乐.",
+        "Instrument": "合成铜管乐器.",
+        "Theme": "运动.",
+        "SNR": 5.0,
+        "ENV": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_music__sm102.wav",
+    "official_info": {
+      "frames": 169344,
+      "samplerate": 44100,
+      "duration": 3.84,
+      "channels": 1,
+      "bytes": 338732
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_music__sm101.wav"
+    ],
+    "local_path": "local/086_speech_music_10.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "087_tta_01",
+    "section": "TTA",
+    "section_key": "tta",
+    "official_src": "static/audio/tta/tta1.wav",
+    "ref_srcs": [],
+    "target_text": "A motor is revving and changing gears",
+    "prompt": "Please generate audio events based on given text.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__tta__tta1.wav",
+    "official_info": {
+      "frames": 441000,
+      "samplerate": 44100,
+      "duration": 10.0,
+      "channels": 1,
+      "bytes": 1764080
+    },
+    "ref_paths": [],
+    "local_path": "local/087_tta_01.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "088_tta_02",
+    "section": "TTA",
+    "section_key": "tta",
+    "official_src": "static/audio/tta/tta2.wav",
+    "ref_srcs": [],
+    "target_text": "Thunder and a gentle rain",
+    "prompt": "Please generate audio events based on given text.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__tta__tta2.wav",
+    "official_info": {
+      "frames": 441000,
+      "samplerate": 44100,
+      "duration": 10.0,
+      "channels": 1,
+      "bytes": 1764080
+    },
+    "ref_paths": [],
+    "local_path": "local/088_tta_02.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "089_tta_03",
+    "section": "TTA",
+    "section_key": "tta",
+    "official_src": "static/audio/tta/tta3.wav",
+    "ref_srcs": [],
+    "target_text": "Continuous snoring of a person",
+    "prompt": "Please generate audio events based on given text.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__tta__tta3.wav",
+    "official_info": {
+      "frames": 441000,
+      "samplerate": 44100,
+      "duration": 10.0,
+      "channels": 1,
+      "bytes": 1764080
+    },
+    "ref_paths": [],
+    "local_path": "local/089_tta_03.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "090_tta_04",
+    "section": "TTA",
+    "section_key": "tta",
+    "official_src": "static/audio/tta/tta4.wav",
+    "ref_srcs": [],
+    "target_text": "Nature sounds with a frog croaking",
+    "prompt": "Please generate audio events based on given text.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__tta__tta4.wav",
+    "official_info": {
+      "frames": 441000,
+      "samplerate": 44100,
+      "duration": 10.0,
+      "channels": 1,
+      "bytes": 1764080
+    },
+    "ref_paths": [],
+    "local_path": "local/090_tta_04.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "091_tta_05",
+    "section": "TTA",
+    "section_key": "tta",
+    "official_src": "static/audio/tta/tta5.wav",
+    "ref_srcs": [],
+    "target_text": "A man talking as a stream of water trickles in the background",
+    "prompt": "Please generate audio events based on given text.\n",
+    "instruction": null,
+    "prompt_text": null,
+    "use_spk_emb": false,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__tta__tta5.wav",
+    "official_info": {
+      "frames": 441000,
+      "samplerate": 44100,
+      "duration": 10.0,
+      "channels": 1,
+      "bytes": 1764080
+    },
+    "ref_paths": [],
+    "local_path": "local/091_tta_05.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "092_speech_sound_01",
+    "section": "Speech/Sound Mono Generation: Single-Channel Generation of Speech and Sound",
+    "section_key": "speech_sound",
+    "official_src": "static/audio/speech_sound/ss12.wav",
+    "ref_srcs": [
+      "static/audio/speech_sound/ss11.wav"
+    ],
+    "target_text": "副主任及以上号别就诊人次，为二百零八点二万。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "ENV": "Birds chirping",
+        "SNR": 10.0,
+        "Genre": null,
+        "Mood": null,
+        "Instrument": null,
+        "Theme": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_sound__ss12.wav",
+    "official_info": {
+      "frames": 239904,
+      "samplerate": 44100,
+      "duration": 5.44,
+      "channels": 1,
+      "bytes": 959696
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_sound__ss11.wav"
+    ],
+    "local_path": "local/092_speech_sound_01.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "093_speech_sound_02",
+    "section": "Speech/Sound Mono Generation: Single-Channel Generation of Speech and Sound",
+    "section_key": "speech_sound",
+    "official_src": "static/audio/speech_sound/ss22.wav",
+    "ref_srcs": [
+      "static/audio/speech_sound/ss21.wav"
+    ],
+    "target_text": "其中又有大部分百分之四十一点九认为，由该品牌影楼拍摄。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "ENV": "Light rain",
+        "SNR": 10.0,
+        "Genre": null,
+        "Mood": null,
+        "Instrument": null,
+        "Theme": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_sound__ss22.wav",
+    "official_info": {
+      "frames": 324576,
+      "samplerate": 44100,
+      "duration": 7.36,
+      "channels": 1,
+      "bytes": 1298384
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_sound__ss21.wav"
+    ],
+    "local_path": "local/093_speech_sound_02.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "094_speech_sound_03",
+    "section": "Speech/Sound Mono Generation: Single-Channel Generation of Speech and Sound",
+    "section_key": "speech_sound",
+    "official_src": "static/audio/speech_sound/ss32.wav",
+    "ref_srcs": [
+      "static/audio/speech_sound/ss31.wav"
+    ],
+    "target_text": "本次有害昆虫科普展，是一场专门为孩子准备的科普教育活动。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "ENV": "Keyboard typing",
+        "SNR": 10.0,
+        "Genre": null,
+        "Mood": null,
+        "Instrument": null,
+        "Theme": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_sound__ss32.wav",
+    "official_info": {
+      "frames": 282240,
+      "samplerate": 44100,
+      "duration": 6.4,
+      "channels": 1,
+      "bytes": 1129040
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_sound__ss31.wav"
+    ],
+    "local_path": "local/094_speech_sound_03.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "095_speech_sound_04",
+    "section": "Speech/Sound Mono Generation: Single-Channel Generation of Speech and Sound",
+    "section_key": "speech_sound",
+    "official_src": "static/audio/speech_sound/ss42.wav",
+    "ref_srcs": [
+      "static/audio/speech_sound/ss41.wav"
+    ],
+    "target_text": "他陪舅舅到简阳一所学校，考察捐资改建事宜。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "ENV": "Fire engine siren",
+        "SNR": 10.0,
+        "Genre": null,
+        "Mood": null,
+        "Instrument": null,
+        "Theme": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_sound__ss42.wav",
+    "official_info": {
+      "frames": 225792,
+      "samplerate": 44100,
+      "duration": 5.12,
+      "channels": 1,
+      "bytes": 903248
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_sound__ss41.wav"
+    ],
+    "local_path": "local/095_speech_sound_04.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  },
+  {
+    "id": "096_speech_sound_05",
+    "section": "Speech/Sound Mono Generation: Single-Channel Generation of Speech and Sound",
+    "section_key": "speech_sound",
+    "official_src": "static/audio/speech_sound/ss52.wav",
+    "ref_srcs": [
+      "static/audio/speech_sound/ss51.wav"
+    ],
+    "target_text": "请语音留言，告诉电话精灵您没有达到父母的哪些要求。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "BGM": {
+        "ENV": "Rainstorm",
+        "SNR": 10.0,
+        "Genre": null,
+        "Mood": null,
+        "Instrument": null,
+        "Theme": null
+      }
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__speech_sound__ss52.wav",
+    "official_info": {
+      "frames": 239904,
+      "samplerate": 44100,
+      "duration": 5.44,
+      "channels": 1,
+      "bytes": 959696
+    },
+    "ref_paths": [
+      "refs/static__audio__speech_sound__ss51.wav"
+    ],
+    "local_path": "local/096_speech_sound_05.wav",
+    "local_info": {
+      "frames": 55125,
+      "samplerate": 44100,
+      "duration": 1.25,
+      "channels": 1,
+      "bytes": 110294
+    },
+    "ok": true,
+    "decode_params": {
+      "source": "existing local file; rerun without --skip-generate and with --force-generate to refresh"
+    }
+  }
+]

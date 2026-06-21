@@ -1,0 +1,102 @@
+[
+  {
+    "id": "058_podcast_01",
+    "official_duration": 12.16,
+    "local_duration": 10.88,
+    "duration_ratio": 0.8947,
+    "similarity": 0.549,
+    "target_text": "speaker_1: 你可以说一下，就大概说一下，可能虽然我也不知道，我看过那部电影没有。 speaker_2: 就是那个叫什么，变相一节课的嘛。 speaker_1: 嗯。 speaker_2: 一部搞笑的电影。 speaker_1: 一部搞笑的。",
+    "asr_text": "你可以说一下，就大概说一下，可能虽然我也不知道我看过那部电影没有，就是那个叫什么《变相一节课》的吗？嗯，一部搞笑的电影，一部搞笑的。",
+    "similarity_without_speaker_labels": 0.9825
+  },
+  {
+    "id": "059_podcast_02",
+    "official_duration": 13.76,
+    "local_duration": 13.76,
+    "duration_ratio": 1.0,
+    "similarity": 0.5755,
+    "target_text": "speaker_1: 所以你想成功的话，就推荐你看这些书。 speaker_2: 我会有时间去看一看的。 speaker_1: 要是像我看的话，我就会感觉特别的。 speaker_2: 枯燥。 speaker_1: 对枯燥无聊毕竟是古文也看不懂除非那些。",
+    "asr_text": "所以你想成功的话，就推荐你看这些书。我会有时间去看一看的。要是像我看的话，我就会感觉特别的枯燥。对，枯燥无聊，毕竟是古文也看不懂，除非那些。",
+    "similarity_without_speaker_labels": 1.0
+  },
+  {
+    "id": "060_podcast_03",
+    "official_duration": 26.24,
+    "local_duration": 22.4,
+    "duration_ratio": 0.8537,
+    "similarity": 0.6954,
+    "target_text": "speaker_1: 知道家长在考虑什么让家长也知道孩子们在考虑什么。 speaker_2: 对。 speaker_1: 减少矛盾。 speaker_2: 对，就是感觉其实出这些电影或者电视剧，也是挺好的让彼此更加了解一下，我感觉如果是一个家长和一个小孩儿，去看电视剧的话，收获也是蛮多的。 speaker_1: 那你还有什么比较好的电影介绍给我呢。",
+    "asr_text": "知道家长在考虑什么，让家长也知道孩子们在考虑什么。对，减少矛盾。对，就是感觉其实出这些电影或者电视剧也是挺好的，让彼此更加了解一下。我感觉如果是一个家长和一个小孩去看电视剧的话，收获也是蛮多的。那你还有什么比较好的电影介绍给我呢？",
+    "similarity_without_speaker_labels": 0.9906
+  },
+  {
+    "id": "061_podcast_04",
+    "official_duration": 17.92,
+    "local_duration": 19.52,
+    "duration_ratio": 1.0893,
+    "similarity": 0.6761,
+    "target_text": "speaker_1: 上个厕所，然后那有专门的人给你，就是你上厕所之前，专门有个人给你递纸了。 speaker_2: 对，上个厕所会出来给你递毛巾。 speaker_1: 啊对，让你去擦手这些什么的。 speaker_2: 是的。 speaker_1: 服务，服务非常周到，不过也有少数人就说，这个服务实在太久了，就是，就，就是像那种，就是那个。",
+    "asr_text": "上个厕所，然后那有专门的人给你，就是你上厕所之前专门有个人给你递纸了。对，上个厕所会出来给你递毛巾。啊，对，让你去擦手这些什么的。是的。服服务非常周到，不过也有少数人就说这个服务实在太久了，就是，就，就是像那种就是那个。",
+    "similarity_without_speaker_labels": 0.9897
+  },
+  {
+    "id": "062_podcast_05",
+    "official_duration": 9.6,
+    "local_duration": 9.92,
+    "duration_ratio": 1.0333,
+    "similarity": 0.5109,
+    "target_text": "speaker_1: 什么东西啊？ speaker_2: 叫那个的哪吒的那个。 speaker_1: 啊，那个哪吒，但是我没有去看一看嘛。 speaker_2: 我也没看过。 speaker_1: 我当时好像是本来是要去看的。",
+    "asr_text": "什么东西啊？叫那个的哪吒的那个。啊，那个哪吒，但是我没有去看一看嘛。我也没看过。我当时好像是本来是要去看的。",
+    "similarity_without_speaker_labels": 1.0
+  },
+  {
+    "id": "063_podcast_06",
+    "official_duration": 11.84,
+    "local_duration": 12.16,
+    "duration_ratio": 1.027,
+    "similarity": 0.5361,
+    "target_text": "speaker_1: 啊，我吃过。 speaker_2: 是不是。 speaker_1: 因为我之前去过山东一次吃过人家那杂粮煎饼。 speaker_2: 反正跟咱们这儿，不一样是吧，正宗的人家那是正宗的。 speaker_1: 本地的。",
+    "asr_text": "啊，我吃过，是不是？因为我之前去过山东一次，吃过人家那杂粮煎饼。反正跟咱们这儿不一样，是吧？正宗的人家那是正宗的。本地的。",
+    "similarity_without_speaker_labels": 1.0
+  },
+  {
+    "id": "064_podcast_07",
+    "official_duration": 10.24,
+    "local_duration": 10.88,
+    "duration_ratio": 1.0625,
+    "similarity": 0.5,
+    "target_text": "speaker_1: 那就之前的妆都毁掉了。 speaker_2: 嗯，是是是。 speaker_1: 然后之后就是睫毛。 speaker_2: 哦，对，那睫毛涂睫毛膏。 speaker_1: 画睫呃涂睫毛的时候，先夹一下睫毛，夹。",
+    "asr_text": "那就之前的妆都毁掉了。嗯，是是是。然后之后就是睫毛。哦，对，那睫毛涂睫毛膏。画睫呃，涂睫毛的时候，先夹一下睫毛。",
+    "similarity_without_speaker_labels": 0.9787
+  },
+  {
+    "id": "065_podcast_08",
+    "official_duration": 11.52,
+    "local_duration": 10.56,
+    "duration_ratio": 0.9167,
+    "similarity": 0.5,
+    "target_text": "speaker_1: 嗯哪三个字。 speaker_2: 足力健。 speaker_1: 哦听说过。 speaker_2: 那你给我讲讲。 speaker_1: 我听说这个足力健对老年人的脚底有好处，而且边走路都能健身是吗。",
+    "asr_text": "哪三个字？足力健。哦，听说过。那你给我讲讲。我听说这个足力健对老年人的脚底有好处，而且边走路都能健身，是吗？",
+    "similarity_without_speaker_labels": 0.9787
+  },
+  {
+    "id": "066_podcast_09",
+    "official_duration": 12.8,
+    "local_duration": 12.48,
+    "duration_ratio": 0.975,
+    "similarity": 0.5429,
+    "target_text": "speaker_1: 就这样子，嗯，一般男生都是看什么电影啊？ 推理的吗？ 还是什么。 speaker_2: 也不是吧，就是看那种，嗯，具体也说不出哪种类型嘛。 speaker_1: 具体也说不出。 speaker_2: 嗯。 speaker_1: 就是都有看一点。",
+    "asr_text": "就这样子。一般男生都是看什么电影啊？推理的吗，还是什么？也不是吧，就是看那种，具体也说不出哪种类型嘛。具体也说不出。就是都有看一点。",
+    "similarity_without_speaker_labels": 0.95
+  },
+  {
+    "id": "067_podcast_10",
+    "official_duration": 22.08,
+    "local_duration": 22.72,
+    "duration_ratio": 1.029,
+    "similarity": 0.6198,
+    "target_text": "speaker_1: 是了，只有你，化化起妆了才能充实呢，自信心呃然后才，感觉自己的心情是美美哒的。 speaker_2: 你想化妆是，呃那就从眉毛开始说不是从打底开始说吧。 speaker_1: 嗯说，好想听呢。 speaker_2: 洁面以后就是拍水乳，水乳霜。 speaker_1: 嗯。",
+    "asr_text": "是了，只有你化化起妆了，才能充实呢，自信心，呃，然后才感觉自己的心情是美美的。你想化妆是，呃，那就从眉毛开始说，不是从打底开始说吧。嗯，说，好想听呢。洁面以后就是拍水乳，水乳霜。嗯。",
+    "similarity_without_speaker_labels": 0.9868
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "001_basic_01_instruction1",
+    "section": "Basic attributes control: Speed、Volume and Pitch Control for Voice Generating",
+    "section_key": "basic",
+    "official_src": "static/audio/basic/bs12.wav",
+    "ref_srcs": [
+      "static/audio/basic/bs11.wav"
+    ],
+    "target_text": "导航开始，全程二十五公里，预计需要十二分钟。",
+    "prompt": "Please generate speech based on the following description.\n",
+    "instruction": {
+      "语速": "慢速"
+    },
+    "prompt_text": null,
+    "use_spk_emb": true,
+    "use_zero_spk_emb": false,
+    "official_path": "official/static__audio__basic__bs12.wav",
+    "official_info": {
+      "frames": 209086,
+      "samplerate": 44100,
+      "duration": 4.7411791383219954,
+      "channels": 1,
+      "bytes": 423262
+    },
+    "ref_paths": [
+      "refs/static__audio__basic__bs11.wav"
+    ],
+    "decode_params": {
+      "max_decode_steps": 200,
+      "cfg": 2.0,
+      "sigma": 0.25,
+      "temperature": 0.0
+    },
+    "local_path": "local/001_basic_01_instruction1.wav",
+    "local_info": {
+      "frames": 268128,
+      "samplerate": 44100,
+      "duration": 6.08,
+      "channels": 1,
+      "bytes": 536300
+    },
+    "elapsed_sec": 24.17393398284912,
+    "rtf": 3.975975984021237,
+    "peak_memory": {
+      "mps_allocated_bytes": 36399975680,
+      "mps_allocated": "33.90 GB",
+      "mps_driver_bytes": 37876695040,
+      "mps_driver": "35.28 GB",
+      "rss_bytes": 1048215552,
+      "rss": "999.66 MB",
+      "sampling_interval_sec": 0.05
+    },
+    "ok": true,
+    "mlx_path": "mlx/001_basic_01_instruction1.wav",
+    "mlx_info": {
+      "frames": 282240,
+      "samplerate": 44100,
+      "duration": 6.4,
+      "channels": 1,
+      "bytes": 564524
+    },
+    "mlx_elapsed_sec": 9.132393836975098,
+    "mlx_rtf": 1.426936537027359,
+    "mlx_peak_memory": {
+      "rss_bytes": 35201089536,
+      "rss": "32.78 GB",
+      "sampling_interval_sec": 0.05
+    },
+    "mlx_decode_params": {
+      "max_decode_steps": 200,
+      "cfg": 2.0,
+      "sigma": 0.25,
+      "temperature": 0.0
+    },
+    "mlx_ok": true
+  }
+]
