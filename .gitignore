@@ -1,0 +1,29 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local model checkpoints and converted MLX weights are too large for git.
+inclusionAI/
+mlx_models/
+*.safetensors
+*.onnx
+
+# Runtime outputs.
+output/
+*.wav
+
+# Benchmark audio/report outputs are generated or downloaded locally.
+benchmarks/**/local/
+benchmarks/**/mlx/
+benchmarks/**/official/
+benchmarks/**/refs/
+benchmarks/**/mlx-vs-mps/
+benchmarks/**/*.partial.json
+
+# Local editor/system files.
+.vscode/
+.idea/

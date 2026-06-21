@@ -1,0 +1,11 @@
+mlx
+numpy
+soundfile
+safetensors
+transformers
+torch
+torchaudio
+onnxruntime
+librosa
+scipy
+gradio
