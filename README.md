@@ -53,6 +53,19 @@ the unused 0.5B test checkpoint were removed. The model directory contains
 `mlx_model_config.json` so the pipeline can load it directly without importing
 the original project.
 
+Download the published MLX checkpoint with the Hugging Face CLI:
+
+```bash
+hf download vanch007/Ming-omni-tts-16.8B-A3B-MLX-bf16 \
+  --local-dir mlx_models/Ming-omni-tts-16.8B-A3B-bf16
+```
+
+Model card: [vanch007/Ming-omni-tts-16.8B-A3B-MLX-bf16](https://huggingface.co/vanch007/Ming-omni-tts-16.8B-A3B-MLX-bf16)
+
+The current local release was generated as bf16 MLX weights. The main weight
+file is approximately 33 GB; its SHA-256 is
+`36a6d8f5e0d8ede6b9f240db0d0ba82e5160465386ce600a0b3e09b69c116f2e`.
+
 Re-export commands:
 
 ```bash
@@ -77,7 +90,7 @@ python scripts/export_mlx_model.py \
 </div>
 
 
-<p align="center">🌐<a href="https://xqacmer.github.io/Ming-omni-tts/">Project Page</a> ｜🤗 <a href="https://huggingface.co/inclusionAI/Ming-omni-tts-0.5B">Hugging Face</a>｜ 🤖 <a href="https://modelscope.cn/models/inclusionAI/Ming-omni-tts-0.5B">ModelScope</a> | 🎮 <a href="https://modelscope.cn/studios/antsipan/ming-uniaudio-demo">Gradio Demo-zh</a> | 🎮 <a href="https://huggingface.co/spaces/cafe3310/ming-uniaudio-demo-en">Gradio Demo-en</a> | 💬 <a href="https://qr.dingtalk.com/action/joingroup?code=v1,k1,O7MiZqrOrB2c7PnUZVBNvmDh/6tghNLMEtXqMteyRIpuRVJIwrSsXmL8oFqU5ajJ&_dt_no_comment=1&origin=11? ">DingTalk(钉钉)</a>
+<p align="center">🌐<a href="https://xqacmer.github.io/Ming-omni-tts/">Project Page</a> ｜🤗 <a href="https://huggingface.co/vanch007/Ming-omni-tts-16.8B-A3B-MLX-bf16">MLX Model</a> ｜🤗 <a href="https://huggingface.co/inclusionAI/Ming-omni-tts-0.5B">Original Model</a>｜ 🤖 <a href="https://modelscope.cn/models/inclusionAI/Ming-omni-tts-0.5B">ModelScope</a> | 🎮 <a href="https://modelscope.cn/studios/antsipan/ming-uniaudio-demo">Gradio Demo-zh</a> | 🎮 <a href="https://huggingface.co/spaces/cafe3310/ming-uniaudio-demo-en">Gradio Demo-en</a> | 💬 <a href="https://qr.dingtalk.com/action/joingroup?code=v1,k1,O7MiZqrOrB2c7PnUZVBNvmDh/6tghNLMEtXqMteyRIpuRVJIwrSsXmL8oFqU5ajJ&_dt_no_comment=1&origin=11? ">DingTalk(钉钉)</a>
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -1118,6 +1131,13 @@ You can download our latest model and Benchmark from both Huggingface and ModelS
         <td style="padding: 8px; text-align: center;">
           <a href="https://huggingface.co/inclusionAI/Ming-omni-tts-16.8B-A3B">🤗 HuggingFace</a><br>
           <a href="https://modelscope.cn/models/inclusionAI/Ming-omni-tts-16.8B-A3B">🤖 ModelScope</a>
+        </td>
+      </tr>
+      <tr>
+        <td style="padding: 8px; text-align: center;">Ming-omni-tts-16.8B-A3B-MLX-bf16</td>
+        <td style="padding: 8px; text-align: center;">
+          <a href="https://huggingface.co/vanch007/Ming-omni-tts-16.8B-A3B-MLX-bf16">🤗 HuggingFace</a><br>
+          <span>Apple Silicon / MLX / bf16</span>
         </td>
       </tr>
     </tbody>
