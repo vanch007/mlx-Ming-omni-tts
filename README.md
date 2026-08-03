@@ -1,10 +1,22 @@
-## MLX Standalone Project
+# Ming-omni-tts MLX
 
-This directory is a standalone MLX port of Ming-omni-tts. It includes the MLX
-runtime code, the local model weights under `inclusionAI/`, speaker embedding
-bridge code, benchmark/report assets, and the original PyTorch reference files
-needed by alignment tests. It does not need imports or files from the original
-`/Users/vanch/Ming-omni-tts` checkout.
+This repository is a standalone Apple Silicon MLX port of Ming-omni-tts. It
+contains the MLX runtime, speaker-embedding bridge, Gradio WebUI, benchmark
+tools, and the PyTorch reference files used by alignment tests. It does not
+import code from the deleted original checkout at `/Users/vanch/Ming-omni-tts`.
+
+The 16.8B-A3B bf16 checkpoint is distributed separately because its converted
+weights are about 33 GB. Place the downloaded checkpoint at
+`mlx_models/Ming-omni-tts-16.8B-A3B-bf16/` before running inference.
+
+## Quick Start
+
+Install the MLX runtime dependencies on Apple Silicon:
+
+```bash
+cd /Users/vanch/mlx-Ming-omni-tts
+python -m pip install -r requirements-mlx.txt
+```
 
 Common commands:
 
@@ -18,19 +30,28 @@ python -m mlx_ming.pipeline \
 
 python scripts/mlx_vs_mps_report.py --skip-generate
 python scripts/mlx_vs_mps_report.py --case-id 001_basic_01_instruction1 --force-generate
-python app.py
+./start.sh
 ```
 
-WebUI starts at `http://127.0.0.1:7860` by default and exposes speech control,
-voice design, music/sound generation, official case replay, and expert
+The WebUI starts at `http://127.0.0.1:7860` by default. `start.sh` automatically
+tries the next available port when 7860 is busy. The WebUI exposes speech
+control, voice design, music/sound generation, official case replay, and expert
 parameter mode.
 
 Current standalone verification snapshot: MLX 96-case report is available at
 `benchmarks/ming-official-demo-listening-report-fixed/mlx-vs-mps/index.html`.
 
-Preconverted directly-loadable model folders:
+## MLX Model
+
+The preconverted directly-loadable model folder is:
 
 - `mlx_models/Ming-omni-tts-16.8B-A3B-bf16`
+
+This project currently keeps only the bf16 MLX release. The int8 experiment and
+the unused 0.5B test checkpoint were removed. The model directory contains
+`mlx_weights.safetensors`, tokenizer files, `campplus.onnx`, and
+`mlx_model_config.json` so the pipeline can load it directly without importing
+the original project.
 
 Re-export commands:
 
